@@ -1,0 +1,135 @@
+{
+  "name": "Book",
+  "type": "object",
+  "properties": {
+    "titolo": {
+      "type": "string",
+      "description": "Titolo del libro da colorare"
+    },
+    "sottotitolo": {
+      "type": "string",
+      "description": "Sottotitolo del libro"
+    },
+    "descrizione": {
+      "type": "string",
+      "description": "Descrizione completa del libro per Amazon KDP"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "dinosauri",
+        "unicorni",
+        "veicoli",
+        "natura",
+        "cibo_carino",
+        "mondo_marino",
+        "fattoria",
+        "spazio",
+        "stagioni",
+        "bilingue",
+        "didattico",
+        "prerequisiti",
+        "narrativo_didattico"
+      ],
+      "description": "Categoria principale del libro"
+    },
+    "fascia_eta": {
+      "type": "string",
+      "enum": [
+        "2-3 anni",
+        "3-4 anni",
+        "4-5 anni",
+        "2-5 anni",
+        "3 anni",
+        "4 anni",
+        "5 anni",
+        "3-5 anni",
+        "4-6 anni",
+        "5-6 anni"
+      ],
+      "default": "2-5 anni",
+      "description": "Fascia d'et\u00e0 target"
+    },
+    "lingua": {
+      "type": "string",
+      "enum": [
+        "italiano",
+        "inglese",
+        "spagnolo",
+        "francese",
+        "tedesco",
+        "portoghese"
+      ],
+      "default": "italiano",
+      "description": "Lingua del libro"
+    },
+    "numero_pagine": {
+      "type": "number",
+      "default": 50,
+      "description": "Numero di pagine da colorare"
+    },
+    "formato": {
+      "type": "string",
+      "enum": [
+        "8.5x11",
+        "8x10",
+        "8.25x6"
+      ],
+      "default": "8.5x11",
+      "description": "Formato trim size KDP"
+    },
+    "stile": {
+      "type": "string",
+      "enum": [
+        "bold_easy",
+        "kawaii",
+        "realistico_semplice",
+        "geometrico",
+        "cartoon",
+        "educativo",
+        "educativo_narrativo"
+      ],
+      "default": "bold_easy",
+      "description": "Stile delle illustrazioni"
+    },
+    "stato": {
+      "type": "string",
+      "enum": [
+        "bozza",
+        "in_lavorazione",
+        "copertina_pronta",
+        "pronto_kdp",
+        "pubblicato"
+      ],
+      "default": "bozza",
+      "description": "Stato di lavorazione del libro"
+    },
+    "copertina_fronte_url": {
+      "type": "string",
+      "description": "URL della copertina frontale"
+    },
+    "copertina_retro_url": {
+      "type": "string",
+      "description": "URL della copertina posteriore"
+    },
+    "copertina_wrap_url": {
+      "type": "string",
+      "description": "URL dell'immagine wrap-around panoramica (fronte+dorso+retro uniti)"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parole chiave per Amazon SEO"
+    },
+    "note": {
+      "type": "string",
+      "description": "Note aggiuntive"
+    }
+  },
+  "required": [
+    "titolo",
+    "categoria"
+  ]
+}
